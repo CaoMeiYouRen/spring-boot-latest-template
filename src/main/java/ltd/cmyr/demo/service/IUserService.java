@@ -1,6 +1,6 @@
 package ltd.cmyr.demo.service;
 
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.baomidou.mybatisplus.spring.service.IService;
 import ltd.cmyr.demo.entity.User;
 
 /**

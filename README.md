@@ -5,7 +5,7 @@
 ## 依赖要求
 
 -   Java >= 21
--   Gradle >= 7.5
+-   Gradle >= 8.14 或 9.x
 -   Mysql >= 8.0
 
 ## 安装依赖
@@ -17,13 +17,13 @@ gradle dependencies --no-daemon
 ## 构建
 
 ```sh
-gradle clean build --no-daemon -x test
+gradle clean build --no-daemon
 ```
 
 ## 运行
 
 ```sh
-java -jar target/main.jar
+java -jar build/libs/main.jar
 ```
 
 ## 测试

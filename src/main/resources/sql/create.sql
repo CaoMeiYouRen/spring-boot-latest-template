@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS `user` (
   `email` varchar(128) NOT NULL,
   PRIMARY KEY (`id`) USING BTREE,
   UNIQUE KEY `IDX_78a916df40e02a9deb1c4b75ed` (`username`),
-  UNIQUE KEY `IDX_e12875dfb3b1d92d7d7c5377e2` (`email`),
+  UNIQUE KEY `IDX_e12875dfb3b1d92d7d7c5377e2` (`email`)
 ) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8 ROW_FORMAT=COMPACT;
 
 -- 正在导出表  test.user 的数据：~5 rows (大约)

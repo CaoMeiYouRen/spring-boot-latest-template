@@ -1,9 +1,11 @@
 package ltd.cmyr.demo;
 
+import ltd.cmyr.demo.config.JsonConfig;
 import ltd.cmyr.demo.controller.DefaultController;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
+import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
+import org.springframework.context.annotation.Import;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.request.MockMvcRequestBuilders;
@@ -16,6 +18,7 @@ import java.time.Instant;
 import java.time.format.DateTimeFormatter;
 
 @WebMvcTest(DefaultController.class)
+@Import(JsonConfig.class)
 class DefaultControllerTest {
 
     @Autowired
@@ -27,7 +30,7 @@ class DefaultControllerTest {
                 .accept(MediaType.APPLICATION_JSON))
                 .andExpect(MockMvcResultMatchers.status().isOk())
                 .andExpect(MockMvcResultMatchers.content().contentType(MediaType.APPLICATION_JSON))
-                .andExpect(MockMvcResultMatchers.jsonPath("$.code").value(200))
+                .andExpect(MockMvcResultMatchers.jsonPath("$.statusCode").value(200))
                 .andExpect(MockMvcResultMatchers.jsonPath("$.message").value("OK"))
                 .andExpect(MockMvcResultMatchers.jsonPath("$.data").isNotEmpty())
                 .andExpect(MockMvcResultMatchers.jsonPath("$.data").isString())

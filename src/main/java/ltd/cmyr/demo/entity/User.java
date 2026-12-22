@@ -32,7 +32,7 @@ public class User implements Serializable {
     @TableField("createdAt")
     private Date createdAt;
 
-    @TableField("createdAt")
+    @TableField("updatedAt")
     private Date updatedAt;
 
 

@@ -15,7 +15,5 @@ jobs:
           java-version: 21
           cache: gradle
           distribution: temurin
-      - name: Build with Gradle
-        run: gradle clean build --no-daemon -x test
-      # - name: Test with Gradle
-      #   run: gradle test --no-daemon
+      - name: Build and test with Gradle
+        run: gradle clean build --no-daemon

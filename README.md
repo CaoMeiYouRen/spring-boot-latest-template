@@ -1,23 +1,23 @@
-# spring-boot-v4-template
+# spring-boot-latest-template
 
-基于 Java 的 Spring Boot 4.X 项目模板
+基于 Java 的 Spring Boot 4.2.1 项目模板
 
 ## 依赖要求
 
 -   Java >= 21
--   Gradle >= 8.14 或 9.x
+-   Gradle >= 8.14 或 9.x（推荐使用 Gradle Wrapper）
 -   Mysql >= 8.0
 
 ## 安装依赖
 
 ```sh
-gradle dependencies --no-daemon
+./gradlew dependencies --no-daemon
 ```
 
 ## 构建
 
 ```sh
-gradle clean build --no-daemon
+./gradlew clean build --no-daemon
 ```
 
 ## 运行
@@ -29,7 +29,7 @@ java -jar build/libs/main.jar
 ## 测试
 
 ```sh
-gradle test --no-daemon
+./gradlew test --no-daemon
 ```
 
 ## 作者

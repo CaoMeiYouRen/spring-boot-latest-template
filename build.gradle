@@ -27,7 +27,7 @@ dependencies {
     testCompileOnly 'org.projectlombok:lombok:1.18.48'
     testAnnotationProcessor 'org.projectlombok:lombok:1.18.48'
     testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
-    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.0'
+    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.1'
     implementation 'com.baomidou:mybatis-plus-spring-boot4-starter:3.5.19'
     implementation 'com.baomidou:mybatis-plus-generator:3.5.19'
     runtimeOnly 'com.mysql:mysql-connector-j'
